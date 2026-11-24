@@ -25,10 +25,8 @@ export const PRODUCTS = Object.freeze([
 // 2. Simple Slide & Name Mappings
 export const KEY_ALIASES = Object.freeze({
   "slide-1": "instant-loan",
-  "slide-2": "free-cibil-check",
-  "slide-3": "home-loan",
-  "slide-4": "business-loan",
-  "slide-5": "gold-loan",
+  "slide-2": "personal-loan",
+  "slide-3": "credit-cards",
   "free-cibil-score-check": "free-cibil-check",
   "credit-card": "credit-cards",
 });
