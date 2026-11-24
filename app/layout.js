@@ -108,7 +108,7 @@ const structuredData = {
       image: "https://www.pay2money.com/opengraph-image.jpg",
       description:
         "Online loan facilitation platform connecting borrowers across India with scheduled commercial banks and RBI-registered NBFCs for personal, business, home, and gold loans.",
-      telephone: "+91 7239037839",
+      telephone: "+91 8447444145",
       email: "info@pay2money.com",
       address: {
         "@type": "PostalAddress",

@@ -31,8 +31,8 @@ export const SITE_CONFIG = {
   director: "Deepak Kumar",
   tagline: "Your Growth, Our Priority",
   slogan: "Loans Se Zyada Aage",
-  phone: "+91 7239037839",
-  phoneHref: "tel:+917239037839",
+  phone: "+91 8447444145",
+  phoneHref: "tel:+918447444145",
   email: "info@pay2money.com",
   emailHref: "mailto:info@pay2money.com",
   address:

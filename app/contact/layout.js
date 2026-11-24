@@ -27,7 +27,7 @@ const contactSchemas = {
       mainEntity: {
         "@type": "FinancialService",
         name: "Pay2Money",
-        telephone: "+91 7239037839",
+        telephone: "+91 8447444145",
         email: "info@pay2money.com",
       },
     },

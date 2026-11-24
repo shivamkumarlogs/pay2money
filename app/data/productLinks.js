@@ -50,7 +50,7 @@ export const DEFAULT_PRODUCT_LINKS = Object.freeze({
     acc[key] = `/contact?service=${key}`;
     return acc;
   }, {}),
-  "cibil-consultation": "tel:+917239037839",
+  "cibil-consultation": "tel:+918447444145",
   "emi-calculator": "/emi-calculator",
   "explore-all-loans": "#loans",
   "calculate-monthly-emi": "/emi-calculator",
