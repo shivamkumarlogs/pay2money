@@ -30,6 +30,8 @@ export const KEY_ALIASES = Object.freeze({
   "slide-3": "credit-cards",
   "free-cibil-score-check": "free-cibil-check",
   "credit-card": "credit-cards",
+  "improve-credit-score": "credit-score-builder",
+  "credit-builder": "credit-score-builder",
   "bajaj-card": "bajaj-emi-card",
   "emi-card": "bajaj-emi-card",
 });
