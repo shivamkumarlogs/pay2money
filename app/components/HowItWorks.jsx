@@ -81,7 +81,7 @@ export default function HowItWorks() {
       {/* Section Header consistent with whole project typography & layout */}
       <div className="max-w-4xl mx-auto text-center space-y-4 mb-14 sm:mb-20">
         <h2 className="text-2xl sm:text-4xl font-black text-brand-primary tracking-tight leading-[1.15]">
-          Fast approvals in three simple steps.
+          Fast approvals in simple steps.
         </h2>
         <p className="text-base sm:text-lg text-slate-600 max-w-2xl mx-auto leading-relaxed font-normal">
           Get sanctioned loan amounts deposited into your bank account with
