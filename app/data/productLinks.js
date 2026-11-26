@@ -20,6 +20,7 @@ export const PRODUCTS = Object.freeze([
   "cibil-consultation",
   "fixed-deposit",
   "credit-score-builder",
+  "bajaj-emi-card",
 ]);
 
 // 2. Simple Slide & Name Mappings
@@ -29,6 +30,8 @@ export const KEY_ALIASES = Object.freeze({
   "slide-3": "credit-cards",
   "free-cibil-score-check": "free-cibil-check",
   "credit-card": "credit-cards",
+  "bajaj-card": "bajaj-emi-card",
+  "emi-card": "bajaj-emi-card",
 });
 
 // 3. String Normalizer (e.g. "Personal Loan" -> "personal-loan")

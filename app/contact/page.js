@@ -29,7 +29,7 @@ const INQUIRY_TOPICS = [
     options: [
       "Free CIBIL Score Check",
       "Improve Credit Score",
-      "Fixed Deposit (FD) Inquiry",
+      "Get Bajaj EMI Card",
     ],
   },
   {
@@ -76,9 +76,10 @@ export default function ContactPage() {
           "commercial-vehicle-loan": "Commercial Vehicle Loan",
           "credit-cards": "Credit Cards Inquiry",
           "free-cibil-check": "Free CIBIL Score Check",
-          "cibil-consultation": "CIBIL Score Consultation",
+          "cibil-consultation": "Improve Credit Score",
           "fixed-deposit": "Fixed Deposit (FD) Inquiry",
           "credit-score-builder": "Improve Credit Score",
+          "bajaj-emi-card": "Get Bajaj EMI Card",
         };
 
         const mappedSubject = serviceMap[service] || "General Inquiry";

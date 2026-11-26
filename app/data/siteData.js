@@ -162,7 +162,7 @@ export const CIBIL_PRODUCTS = [
     icon: <Gauge />,
   },
   {
-    id: "credit-score-builder",
+    id: "improve-credit-score",
     title: "Improve Credit Score",
     name: "Improve Credit Score",
     desc: "1-on-1 advisor support to boost your score to 750+",
@@ -171,13 +171,14 @@ export const CIBIL_PRODUCTS = [
     icon: <TrendingUp />,
   },
   {
-    id: "fixed-deposit",
-    title: "Fixed Deposit (FD)",
-    name: "Fixed Deposit (FD)",
-    desc: "High interest rates up to 9.1% with DICGC cover",
-    href: "#calculator",
-    img: "/images/icons/fixed-deposit.png",
-    icon: <PiggyBank />,
+    id: "emi-card",
+    title: "Get EMI Card",
+    name: "Get EMI Card",
+    desc: "Pre-approved limit up to ₹2 Lakhs with No Cost EMI",
+    href: "/#loans",
+    gridHref: "#calculator",
+    img: "/images/icons/bajaj-emi-card.png",
+    icon: <BadgePercent />,
   },
 ];
 
