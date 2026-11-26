@@ -28,9 +28,8 @@ const INQUIRY_TOPICS = [
     group: "Credit & Financial Tools",
     options: [
       "Free CIBIL Score Check",
-      "CIBIL Score Consultation",
+      "Improve Credit Score",
       "Fixed Deposit (FD) Inquiry",
-      "Credit Score Builder",
     ],
   },
   {
@@ -79,7 +78,7 @@ export default function ContactPage() {
           "free-cibil-check": "Free CIBIL Score Check",
           "cibil-consultation": "CIBIL Score Consultation",
           "fixed-deposit": "Fixed Deposit (FD) Inquiry",
-          "credit-score-builder": "Credit Score Builder",
+          "credit-score-builder": "Improve Credit Score",
         };
 
         const mappedSubject = serviceMap[service] || "General Inquiry";

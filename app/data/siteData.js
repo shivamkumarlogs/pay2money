@@ -162,13 +162,13 @@ export const CIBIL_PRODUCTS = [
     icon: <Gauge />,
   },
   {
-    id: "cibil-consultation",
-    title: "CIBIL Score Consultation",
-    name: "CIBIL Score Consultation",
+    id: "credit-score-builder",
+    title: "Improve Credit Score",
+    name: "Improve Credit Score",
     desc: "1-on-1 advisor support to boost your score to 750+",
     href: "#footer",
-    img: "/images/icons/cibil-consultation.png",
-    icon: <PhoneCall />,
+    img: "/images/icons/credit-builder.png",
+    icon: <TrendingUp />,
   },
   {
     id: "fixed-deposit",
@@ -178,15 +178,6 @@ export const CIBIL_PRODUCTS = [
     href: "#calculator",
     img: "/images/icons/fixed-deposit.png",
     icon: <PiggyBank />,
-  },
-  {
-    id: "credit-score-builder",
-    title: "Credit Score Builder",
-    name: "Credit Score Builder",
-    desc: "Build your credit score from scratch with ease",
-    href: "#cibil",
-    img: "/images/icons/credit-builder.png",
-    icon: <TrendingUp />,
   },
 ];
 
