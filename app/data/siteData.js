@@ -243,9 +243,9 @@ export const HERO_SLIDES = [
     cta: "Explore Cards",
     href: "#calculator",
     bg: "bg-[#142A4A]",
-    image: "/images/hero/credit-cards-v2.webp",
-    imgAlt: "Premium gold and titanium contactless credit cards",
-    imgPosition: "object-[70%_center] sm:object-center",
+    image: "/images/hero/credit-cards-v3.webp",
+    imgAlt: "Person making secure online credit card payment on laptop",
+    imgPosition: "object-center",
   },
 ];
 
