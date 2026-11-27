@@ -10,10 +10,7 @@ export default function Hero() {
       <div className="max-w-5xl mx-auto text-center space-y-8">
         {/* High-Impact Headline */}
         <h1 className="text-4xl sm:text-5xl lg:text-6xl font-black text-brand-primary tracking-tight leading-[1.15] max-w-4xl mx-auto">
-          Loans at the{" "}
-          <span className="text-brand-accent">
-            Lowest Rates.
-          </span>
+          Loans at the <span className="text-brand-accent">Lowest Rates.</span>
         </h1>
 
         {/* Concise Value Proposition */}
@@ -47,11 +44,11 @@ export default function Hero() {
         <div className="flex flex-wrap items-center justify-center gap-y-2 gap-x-6 text-xs sm:text-sm font-semibold text-slate-500 pt-3">
           <span className="flex items-center gap-1.5">
             <CheckCircle2 className="w-4 h-4 text-brand-accent shrink-0" />
-            Zero Impact on CIBIL to Check
+            Instant Digital Sanction
           </span>
           <span className="flex items-center gap-1.5">
             <CheckCircle2 className="w-4 h-4 text-brand-accent shrink-0" />
-            Instant Digital Sanction
+            Zero Impact on CIBIL
           </span>
         </div>
       </div>
