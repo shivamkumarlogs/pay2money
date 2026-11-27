@@ -86,6 +86,16 @@ export const LOAN_PRODUCTS = [
     img: "/images/icons/home-loan.png",
     icon: <Home />,
   },
+    {
+    id: "gold-loan",
+    title: "Gold Loan",
+    name: "Gold Loan",
+    desc: "30-minute instant cash with safe bank vault storage",
+    href: "/#loans",
+    gridHref: "#calculator",
+    img: "/images/icons/gold-loan.png",
+    icon: <Coins />,
+  },
   {
     id: "loan-against-property",
     title: "Loan Against Property",
@@ -106,16 +116,7 @@ export const LOAN_PRODUCTS = [
     img: "/images/icons/car-loan.png",
     icon: <Car />,
   },
-  {
-    id: "gold-loan",
-    title: "Gold Loan",
-    name: "Gold Loan",
-    desc: "30-minute instant cash with safe bank vault storage",
-    href: "/#loans",
-    gridHref: "#calculator",
-    img: "/images/icons/gold-loan.png",
-    icon: <Coins />,
-  },
+
   {
     id: "education-loan",
     title: "Education Loan",
