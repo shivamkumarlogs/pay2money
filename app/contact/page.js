@@ -33,6 +33,14 @@ const INQUIRY_TOPICS = [
     ],
   },
   {
+    group: "Savings & Investments",
+    options: [
+      "Open Saving Account",
+      "Open Demat Account",
+      "Fixed Deposit (FD) Inquiry",
+    ],
+  },
+  {
     group: "General Support",
     options: [
       "General Inquiry",
@@ -80,6 +88,8 @@ export default function ContactPage() {
           "fixed-deposit": "Fixed Deposit (FD) Inquiry",
           "credit-score-builder": "Improve Credit Score",
           "bajaj-emi-card": "Get Bajaj EMI Card",
+          "savings-account": "Open Saving Account",
+          "demat-account": "Open Demat Account",
         };
 
         const mappedSubject = serviceMap[service] || "General Inquiry";

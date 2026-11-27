@@ -183,6 +183,41 @@ export const CIBIL_PRODUCTS = [
 ];
 
 // ==========================================
+// 4. Savings & Investment Accounts
+// ==========================================
+export const ACCOUNT_PRODUCTS = [
+  {
+    id: "savings-account",
+    title: "Open Saving Account",
+    name: "Open Saving Account",
+    desc: "Digital savings account with high interest rates",
+    href: "/#loans",
+    gridHref: "#calculator",
+    img: "/images/icons/savings-account.png",
+    icon: <Landmark />,
+  },
+  {
+    id: "demat-account",
+    title: "Open Demat Account",
+    name: "Open Demat Account",
+    desc: "Secure, paperless management of your investments",
+    href: "/#loans",
+    gridHref: "#calculator",
+    img: "/images/icons/demat-account.png",
+    icon: <TrendingUp />,
+  },
+  {
+    id: "fixed-deposit",
+    title: "Fixed Deposit (FD)",
+    name: "Fixed Deposit (FD)",
+    desc: "High interest rates up to 9.1% with DICGC cover",
+    href: "#calculator",
+    img: "/images/icons/fixed-deposit.png",
+    icon: <PiggyBank />,
+  },
+];
+
+// ==========================================
 // 4. Tools Navigation Items (Navbar Dropdown)
 // ==========================================
 export const NAV_TOOLS = [
@@ -218,8 +253,7 @@ export const HERO_SLIDES = [
   {
     id: "personal-loan",
     title: "Flexible Personal Loan",
-    subtitle:
-      "Get funds up to ₹50 Lakhs in minutes with minimal paperwork.",
+    subtitle: "Get funds up to ₹50 Lakhs in minutes with minimal paperwork.",
     cta: "Apply Now",
     href: "#calculator",
     bg: "bg-[#0E223D]",
@@ -276,7 +310,8 @@ export const ABOUT_PAGE_DATA = {
   },
   story: {
     tag: "Why We Started",
-    title: "Borrowing money is a major life moment. It shouldn't feel stressful.",
+    title:
+      "Borrowing money is a major life moment. It shouldn't feel stressful.",
     paragraphs: [
       "Whether you are buying your first home, expanding your workshop, covering unexpected medical bills, or funding your children's higher education, borrowing money marks a turning point in life. Yet for millions of Indians, the lending process has traditionally felt intimidating, opaque, and full of friction.",
       "Before Pay2Money, getting a loan often meant endless visits to bank branches, filling out stacks of duplicate paperwork, and dealing with local middlemen who charged steep commissions while keeping interest terms unclear. Borrowers had no easy way to know if they were getting the best rate or what hidden fees awaited them.",
