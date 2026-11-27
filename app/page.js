@@ -7,6 +7,7 @@ import HowItWorks from "./components/HowItWorks";
 import Faq from "./components/Faq";
 import CtaBanner from "./components/CtaBanner";
 import Hero from "./components/Hero";
+import UspMarquee from "./components/UspMarquee";
 import Footer from "./components/Footer";
 import { FAQ_ITEMS, LOAN_PRODUCTS } from "./data/siteData";
 
@@ -53,6 +54,7 @@ export default function Home() {
       <main className="flex-1">
         <HeroSlider />
         <Hero />
+        <UspMarquee />
         <ProductGrid />
         <EmiCalculator />
         <HowItWorks />

@@ -1,13 +1,12 @@
 "use client";
 
 import React from "react";
-import { CheckCircle2 } from "lucide-react";
 import Button from "./Button";
 
 export default function Hero() {
   return (
-    <section className="bg-white py-16 sm:py-24 px-4 sm:px-6 lg:px-8">
-      <div className="max-w-5xl mx-auto text-center space-y-8">
+    <section className="bg-white pt-12 pb-6 sm:pt-16 sm:pb-8 px-4 sm:px-6 lg:px-8">
+      <div className="max-w-5xl mx-auto text-center space-y-7">
         {/* High-Impact Headline */}
         <h1 className="text-4xl sm:text-5xl lg:text-6xl font-black text-brand-primary tracking-tight leading-[1.15] max-w-4xl mx-auto">
           Loans at the <span className="text-brand-accent">Lowest Rates.</span>
@@ -15,12 +14,12 @@ export default function Hero() {
 
         {/* Concise Value Proposition */}
         <p className="text-base sm:text-lg text-slate-600 max-w-2xl mx-auto leading-relaxed font-normal">
-          Get personal, home, and business loans through India's top lending
+          Get personal, home, and business loans through India&apos;s top lending
           partners. Completely digital, zero hidden fees, and fast sanction.
         </p>
 
         {/* Clean, Polished Action Buttons */}
-        <div className="flex flex-col sm:flex-row items-center justify-center gap-3.5 pt-2">
+        <div className="flex flex-col sm:flex-row items-center justify-center gap-3.5 pt-1">
           <Button
             href="#loans"
             variant="primary"
@@ -38,18 +37,6 @@ export default function Hero() {
           >
             Calculate Monthly EMI
           </Button>
-        </div>
-
-        {/* Micro-Trust Highlights */}
-        <div className="flex flex-wrap items-center justify-center gap-y-2 gap-x-6 text-xs sm:text-sm font-semibold text-slate-500 pt-3">
-          <span className="flex items-center gap-1.5">
-            <CheckCircle2 className="w-4 h-4 text-brand-accent shrink-0" />
-            Instant Digital Sanction
-          </span>
-          <span className="flex items-center gap-1.5">
-            <CheckCircle2 className="w-4 h-4 text-brand-accent shrink-0" />
-            Zero Impact on CIBIL
-          </span>
         </div>
       </div>
     </section>
