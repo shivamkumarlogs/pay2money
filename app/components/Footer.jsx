@@ -17,7 +17,7 @@ export default function Footer() {
           <div className="flex items-center">
             <Link href="/" className="inline-flex items-center gap-2">
               <span className="text-2xl font-black tracking-tight text-white">
-                Pay2<span className="text-brand-accent">Money</span>
+                Pay<span className="text-brand-accent">2</span>Money
               </span>
             </Link>
           </div>

@@ -110,8 +110,9 @@ export default function Navbar() {
               className="flex items-center h-10 group"
             >
               <div className="flex items-center text-2xl font-extrabold tracking-tight leading-none">
-                <span className="text-brand-primary">Pay2</span>
-                <span className="text-brand-accent">Money</span>
+                <span className="text-brand-primary">Pay</span>
+                <span className="text-brand-accent">2</span>
+                <span className="text-brand-primary">Money</span>
               </div>
             </Link>
 
@@ -254,8 +255,9 @@ export default function Navbar() {
             {/* Drawer Top Header */}
             <div className="flex items-center justify-between px-4 h-16 border-b border-slate-100">
               <div className="flex items-center h-10 text-xl font-extrabold tracking-tight leading-none">
-                <span className="text-brand-primary">Pay2</span>
-                <span className="text-brand-accent">Money</span>
+                <span className="text-brand-primary">Pay</span>
+                <span className="text-brand-accent">2</span>
+                <span className="text-brand-primary">Money</span>
               </div>
               <button
                 onClick={closeMobileMenu}
