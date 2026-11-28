@@ -1,5 +1,3 @@
-"use client";
-
 import React from "react";
 import {
   Zap,
@@ -50,12 +48,10 @@ const USP_ITEMS = [
 ];
 
 export default function UspMarquee() {
-  // Triplicate array for a guaranteed seamless, glitch-free continuous loop
   const marqueeItems = [...USP_ITEMS, ...USP_ITEMS, ...USP_ITEMS];
 
   return (
     <section className="relative py-4 sm:py-6 bg-white overflow-hidden select-none">
-      {/* Self-Contained GPU-Accelerated CSS Marquee Animation */}
       <style>{`
         @keyframes smoothMarquee {
           0% {
@@ -76,7 +72,6 @@ export default function UspMarquee() {
         }
       `}</style>      
 
-      {/* Moving Track */}
       <div className="flex overflow-hidden">
         <div className="marquee-track flex gap-3.5 sm:gap-4 pl-4 sm:pl-6">
           {marqueeItems.map((item, idx) => (

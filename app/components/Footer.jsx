@@ -1,5 +1,3 @@
-"use client";
-
 import React from "react";
 import Link from "next/link";
 import { MapPin, Phone, Mail } from "lucide-react";
@@ -11,9 +9,7 @@ export default function Footer() {
   return (
     <footer id="footer" className="bg-brand-dark text-slate-300 pt-4 pb-4 border-t border-white/5">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        {/* Simple Top Row: Brand & Contact */}
         <div className="flex flex-col md:flex-row justify-between items-start md:items-center gap-8">
-          {/* Brand */}
           <div className="flex items-center">
             <Link href="/" className="inline-flex items-center gap-2">
               <span className="text-2xl font-black tracking-tight text-white">
@@ -22,7 +18,6 @@ export default function Footer() {
             </Link>
           </div>
 
-          {/* Contact Details from siteData */}
           <div className="flex flex-col sm:flex-row flex-wrap items-start sm:items-center gap-x-6 gap-y-2 text-xs text-slate-400">
             <p className="flex items-center gap-1.5 text-[11px] text-slate-400 max-w-xs sm:max-w-sm">
               <MapPin className="w-3.5 h-3.5 text-brand-accent shrink-0" />
@@ -51,7 +46,6 @@ export default function Footer() {
           </div>
         </div>
 
-        {/* Regulatory Disclaimer & Copyright */}
         <div className="pt-4 text-xs text-slate-400 space-y-3">
           <div className="p-4 rounded-xl bg-[#060E1C] border border-white/5 space-y-2">
             <p className="font-bold text-slate-300 uppercase tracking-wider text-[11px]">
@@ -75,7 +69,6 @@ export default function Footer() {
             </div>
           </div>
         </div>
-
       </div>
     </footer>
   );
