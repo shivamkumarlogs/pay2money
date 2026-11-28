@@ -22,9 +22,7 @@ import {
   PhoneOff,
 } from "lucide-react";
 
-// ==========================================
 // 1. Core Brand & Contact Information
-// ==========================================
 export const SITE_CONFIG = {
   name: "Pay2Money",
   companyName: "PM Finance Services Pvt Ltd",
@@ -42,9 +40,7 @@ export const SITE_CONFIG = {
     "Pay2Money (PM Finance Services Pvt Ltd) is an online loan facilitation platform. Pay2Money is NOT a bank or a Non-Banking Financial Company (NBFC) registered under the Reserve Bank of India Act, 1934. We do not directly lend money to consumers. We connect borrowers with partner banks and RBI-registered NBFCs.",
 };
 
-// ==========================================
 // 2. Primary Loan Products (Navbar + ProductGrid)
-// ==========================================
 export const LOAN_PRODUCTS = [
   {
     id: "instant-loan",
@@ -149,9 +145,7 @@ export const LOAN_PRODUCTS = [
   },
 ];
 
-// ==========================================
 // 3. CIBIL & Credit Assessment Tools
-// ==========================================
 export const CIBIL_PRODUCTS = [
   {
     id: "free-cibil-check",
@@ -183,9 +177,7 @@ export const CIBIL_PRODUCTS = [
   },
 ];
 
-// ==========================================
 // 4. Savings & Investment Accounts
-// ==========================================
 export const ACCOUNT_PRODUCTS = [
   {
     id: "savings-account",
@@ -218,9 +210,7 @@ export const ACCOUNT_PRODUCTS = [
   },
 ];
 
-// ==========================================
-// 4. Tools Navigation Items (Navbar Dropdown)
-// ==========================================
+// 5. Tools Navigation Items (Navbar Dropdown)
 export const NAV_TOOLS = [
   {
     name: "EMI Calculator",
@@ -235,9 +225,7 @@ export const NAV_TOOLS = [
   },
 ];
 
-// ==========================================
-// 5. Hero Carousel Slides (HeroSlider)
-// ==========================================
+// 6. Hero Carousel Slides (HeroSlider)
 export const HERO_SLIDES = [
   {
     id: "instant-loan",
@@ -276,9 +264,7 @@ export const HERO_SLIDES = [
   },
 ];
 
-// ==========================================
-// 6. How It Works Steps (HowItWorks)
-// ==========================================
+// 7. How It Works Steps (HowItWorks)
 export const HOW_IT_WORKS_STEPS = [
   {
     num: "1",
@@ -300,9 +286,7 @@ export const HOW_IT_WORKS_STEPS = [
   },
 ];
 
-// ==========================================
-// 7. About Page Content & Core Commitments
-// ==========================================
+// 8. About Page Content & Core Commitments
 export const ABOUT_PAGE_DATA = {
   hero: {
     title: "Loans made straightforward and honest.",
@@ -346,9 +330,7 @@ export const ABOUT_PROMISES = [
   },
 ];
 
-// ==========================================
-// 8. Frequently Asked Questions (FAQ)
-// ==========================================
+// 9. Frequently Asked Questions (FAQ)
 export const FAQ_ITEMS = [
   {
     question: "What is Pay2Money?",

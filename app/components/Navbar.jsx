@@ -55,20 +55,15 @@ function NavLinkItem({ item, onClick, isMobile = false }) {
 export default function Navbar() {
   const pathname = usePathname();
 
-  // Route active states
   const isAbout = pathname === "/about";
   const isContact = pathname === "/contact";
   const isTools = pathname === "/emi-calculator";
   const isLoans = pathname.startsWith("/loans");
 
-  // Desktop: single active dropdown tracker (null | 'loans' | 'tools')
   const [activeDropdown, setActiveDropdown] = useState(null);
-
-  // Mobile: drawer open boolean and active accordion tracker (null | 'loans' | 'tools')
   const [mobileOpen, setMobileOpen] = useState(false);
   const [activeAccordion, setActiveAccordion] = useState(null);
 
-  // Bulletproof Scroll Lock (Radix / Moneyview standard)
   useEffect(() => {
     if (mobileOpen) {
       const scrollY = window.scrollY;

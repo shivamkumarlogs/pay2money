@@ -85,7 +85,7 @@ export async function POST(request) {
       } catch (err) {
         console.error("Failed to forward lead to Google Sheets:", err.message);
       }
-    } else {
+    } else if (process.env.NODE_ENV !== "production") {
       console.log("[PAY2MONEY LEAD CAPTURED - LOCAL DEV MODE]:", leadData);
     }
 

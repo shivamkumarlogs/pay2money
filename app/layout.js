@@ -3,10 +3,6 @@ import Script from "next/script";
 import "./globals.css";
 import { LinksProvider } from "./context/LinksContext";
 
-// ============================================================================
-// SELF-HOSTED ENTERPRISE FONT (next/font/local)
-// Zero layout shifts (CLS = 0), zero external network calls, 100% offline-ready
-// ============================================================================
 const manrope = localFont({
   src: "./fonts/Manrope-Variable.ttf",
   variable: "--font-primary",

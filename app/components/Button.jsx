@@ -4,15 +4,6 @@ import React from "react";
 import Link from "next/link";
 import { Loader2 } from "lucide-react";
 
-/**
- * Universal Button Component for Pay2Money Design System
- * 
- * Supports:
- * - Polymorphic rendering: <button>, <Link> (for internal routes), or <a> (for anchor / external links / route handlers)
- * - Variants: 'primary', 'accent', 'outline', 'white', 'ghost'
- * - Sizes: 'sm', 'md', 'lg'
- * - Full width option, loading state, icon support
- */
 export default function Button({
   children,
   variant = "primary",
