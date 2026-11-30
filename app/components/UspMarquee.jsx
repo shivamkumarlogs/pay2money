@@ -72,12 +72,12 @@ export default function UspMarquee() {
         }
       `}</style>      
 
-      <div className="flex overflow-hidden">
+      <div className="flex">
         <div className="marquee-track flex gap-3.5 sm:gap-4 pl-4 sm:pl-6">
           {marqueeItems.map((item, idx) => (
             <div
               key={`${item.title}-${idx}`}
-              className="w-56 sm:w-64 p-4 sm:p-5 rounded-2xl bg-white border border-slate-200/80 shadow-xs shrink-0 flex flex-col justify-between"
+              className="w-56 sm:w-64 p-4 sm:p-5 rounded-2xl bg-white border border-slate-200/80 shrink-0 flex flex-col justify-between"
             >
               <div className="text-brand-accent mb-3.5">
                 {item.icon}
