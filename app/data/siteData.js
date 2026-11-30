@@ -82,7 +82,7 @@ export const LOAN_PRODUCTS = [
     img: "/images/icons/home-loan.png",
     icon: <Home />,
   },
-    {
+  {
     id: "gold-loan",
     title: "Gold Loan",
     name: "Gold Loan",
@@ -252,10 +252,10 @@ export const HERO_SLIDES = [
   },
   {
     id: "credit-cards",
-    title: "Best Credit Cards",
+    title: "Best Credit Card",
     subtitle:
-      "Exclusive lifetime-free cards with reward points and airport lounge access.",
-    cta: "Explore Cards",
+      "Exclusive lifetime-free card with reward points and airport lounge access.",
+    cta: "Apply Now",
     href: "#calculator",
     bg: "bg-[#142A4A]",
     image: "/images/hero/credit-cards-v3.webp",
