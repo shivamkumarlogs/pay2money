@@ -2,6 +2,7 @@ import localFont from "next/font/local";
 import Script from "next/script";
 import "./globals.css";
 import { LinksProvider } from "./context/LinksContext";
+import WhatsAppButton from "./components/WhatsAppButton";
 
 const manrope = localFont({
   src: "./fonts/Manrope-Variable.ttf",
@@ -165,6 +166,7 @@ export default function RootLayout({ children }) {
       </head>
       <body className="antialiased min-h-screen text-brand-text bg-brand-surface font-sans">
         <LinksProvider>{children}</LinksProvider>
+        <WhatsAppButton />
       </body>
     </html>
   );

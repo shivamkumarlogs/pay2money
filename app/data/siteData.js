@@ -34,6 +34,8 @@ export const SITE_CONFIG = {
   slogan: "Loans Se Zyada Aage",
   phone: "+91 8447444145",
   phoneHref: "tel:+918447444145",
+  whatsappHref:
+    "https://wa.me/918447444145?text=Hi%20Pay2Money%2C%20I%20would%20like%20assistance%20with%20a%20loan%20inquiry.",
   email: "info@pay2money.com",
   emailHref: "mailto:info@pay2money.com",
   address:
