@@ -10,9 +10,9 @@ const BANK_PARTNERS = [
   { name: "Yes Bank", logo: "/images/partners/yes.svg" },
   { name: "Federal Bank", logo: "/images/partners/federal.svg" },
   { name: "RBL Bank", logo: "/images/partners/rbl.svg" },
-  { name: "Bandhan Bank", logo: "/images/partners/bandhan.png" },
+  { name: "Bandhan Bank", logo: "/images/partners/bandhan.webp" },
   { name: "IDBI Bank", logo: "/images/partners/idbi.svg" },
-  { name: "South Indian Bank", logo: "/images/partners/south-indian.png" },
+  { name: "South Indian Bank", logo: "/images/partners/south-indian.webp" },
 ];
 
 export default function PartnersMarquee() {
@@ -62,7 +62,7 @@ export default function PartnersMarquee() {
               <img
                 src={partner.logo}
                 alt={partner.name}
-                loading="lazy"
+                loading="eager"
                 decoding="async"
                 className="max-h-9 sm:max-h-10 w-auto max-w-full object-contain"
               />

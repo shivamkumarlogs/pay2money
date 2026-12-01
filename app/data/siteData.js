@@ -1,4 +1,7 @@
 import React from "react";
+import instantLoanHero from "../../public/images/hero/instant-loan-v2.webp";
+import personalLoanHero from "../../public/images/hero/personal-loan-v2.webp";
+import creditCardHero from "../../public/images/hero/credit-cards-v3.webp";
 import {
   Zap,
   User,
@@ -49,7 +52,7 @@ export const LOAN_PRODUCTS = [
     desc: "Approval in 10 minutes, direct bank transfer",
     href: "/#loans",
     gridHref: "#calculator",
-    img: "/images/icons/instant-loan.png",
+    img: "/images/icons/instant-loan.webp",
     icon: <Zap />,
   },
   {
@@ -59,7 +62,7 @@ export const LOAN_PRODUCTS = [
     desc: "Get up to ₹50 Lakhs in minutes",
     href: "/#loans",
     gridHref: "#calculator",
-    img: "/images/icons/personal-loan.png",
+    img: "/images/icons/personal-loan.webp",
     icon: <User />,
   },
   {
@@ -69,7 +72,7 @@ export const LOAN_PRODUCTS = [
     desc: "Fuel your growth with up to ₹75 Lakhs instantly",
     href: "/#loans",
     gridHref: "#calculator",
-    img: "/images/icons/business-loan.png",
+    img: "/images/icons/business-loan.webp",
     icon: <Briefcase />,
   },
   {
@@ -79,7 +82,7 @@ export const LOAN_PRODUCTS = [
     desc: "Lowest interest rates starting at 7.10%* p.a.",
     href: "/#loans",
     gridHref: "#calculator",
-    img: "/images/icons/home-loan.png",
+    img: "/images/icons/home-loan.webp",
     icon: <Home />,
   },
   {
@@ -89,7 +92,7 @@ export const LOAN_PRODUCTS = [
     desc: "30-minute instant cash with safe bank vault storage",
     href: "/#loans",
     gridHref: "#calculator",
-    img: "/images/icons/gold-loan.png",
+    img: "/images/icons/gold-loan.webp",
     icon: <Coins />,
   },
   {
@@ -99,7 +102,7 @@ export const LOAN_PRODUCTS = [
     desc: "Unlock higher value - up to ₹10 Crore in 1 day*",
     href: "/#loans",
     gridHref: "#calculator",
-    img: "/images/icons/property-loan.png",
+    img: "/images/icons/property-loan.webp",
     icon: <Building2 />,
   },
   {
@@ -109,7 +112,7 @@ export const LOAN_PRODUCTS = [
     desc: "Drive home your dream car with 100% on-road funding",
     href: "/#loans",
     gridHref: "#calculator",
-    img: "/images/icons/car-loan.png",
+    img: "/images/icons/car-loan.webp",
     icon: <Car />,
   },
 
@@ -120,7 +123,7 @@ export const LOAN_PRODUCTS = [
     desc: "Fund higher education in India or premier universities abroad",
     href: "/#loans",
     gridHref: "#calculator",
-    img: "/images/icons/education-loan.png",
+    img: "/images/icons/education-loan.webp",
     icon: <GraduationCap />,
   },
   {
@@ -130,7 +133,7 @@ export const LOAN_PRODUCTS = [
     desc: "Fast funding for trucks, buses, tractors and transport fleets",
     href: "/#loans",
     gridHref: "#calculator",
-    img: "/images/icons/commercial-vehicle-loan.png",
+    img: "/images/icons/commercial-vehicle-loan.webp",
     icon: <Truck />,
   },
   {
@@ -140,7 +143,7 @@ export const LOAN_PRODUCTS = [
     desc: "Free credit card with airport lounge & rewards",
     href: "/#loans",
     gridHref: "#calculator",
-    img: "/images/icons/credit-cards.png",
+    img: "/images/icons/credit-cards.webp",
     icon: <CreditCard />,
   },
 ];
@@ -153,7 +156,7 @@ export const CIBIL_PRODUCTS = [
     name: "Free CIBIL Score Check",
     desc: "Check your official score in 30 seconds for free",
     href: "#cibil",
-    img: "/images/icons/cibil-check.png",
+    img: "/images/icons/cibil-check.webp",
     icon: <Gauge />,
   },
   {
@@ -162,7 +165,7 @@ export const CIBIL_PRODUCTS = [
     name: "Improve Credit Score",
     desc: "1-on-1 advisor support to boost your score to 750+",
     href: "#footer",
-    img: "/images/icons/credit-builder.png",
+    img: "/images/icons/credit-builder.webp",
     icon: <TrendingUp />,
   },
   {
@@ -172,7 +175,7 @@ export const CIBIL_PRODUCTS = [
     desc: "Pre-approved limit up to ₹2 Lakhs with No Cost EMI",
     href: "/#loans",
     gridHref: "#calculator",
-    img: "/images/icons/bajaj-emi-card.png",
+    img: "/images/icons/bajaj-emi-card.webp",
     icon: <BadgePercent />,
   },
 ];
@@ -186,7 +189,7 @@ export const ACCOUNT_PRODUCTS = [
     desc: "Digital savings account with high interest rates",
     href: "/#loans",
     gridHref: "#calculator",
-    img: "/images/icons/savings-account.png",
+    img: "/images/icons/savings-account.webp",
     icon: <Landmark />,
   },
   {
@@ -196,7 +199,7 @@ export const ACCOUNT_PRODUCTS = [
     desc: "Secure, paperless management of your investments",
     href: "/#loans",
     gridHref: "#calculator",
-    img: "/images/icons/demat-account.png",
+    img: "/images/icons/demat-account.webp",
     icon: <TrendingUp />,
   },
   {
@@ -205,7 +208,7 @@ export const ACCOUNT_PRODUCTS = [
     name: "Fixed Deposit (FD)",
     desc: "High interest rates up to 9.1% with DICGC cover",
     href: "#calculator",
-    img: "/images/icons/fixed-deposit.png",
+    img: "/images/icons/fixed-deposit.webp",
     icon: <PiggyBank />,
   },
 ];
@@ -235,7 +238,7 @@ export const HERO_SLIDES = [
     cta: "Apply Now",
     href: "#calculator",
     bg: "bg-brand-primary",
-    image: "/images/hero/instant-loan-v2.webp",
+    image: instantLoanHero,
     imgAlt: "Indian Rupee currency notes and coins",
     imgPosition: "object-center",
   },
@@ -246,7 +249,7 @@ export const HERO_SLIDES = [
     cta: "Apply Now",
     href: "#calculator",
     bg: "bg-[#0E223D]",
-    image: "/images/hero/personal-loan-v2.webp",
+    image: personalLoanHero,
     imgAlt: "Happy professional with loan approval on smartphone",
     imgPosition: "object-[75%_center] sm:object-center",
   },
@@ -258,7 +261,7 @@ export const HERO_SLIDES = [
     cta: "Apply Now",
     href: "#calculator",
     bg: "bg-[#142A4A]",
-    image: "/images/hero/credit-cards-v3.webp",
+    image: creditCardHero,
     imgAlt: "Person making secure online credit card payment on laptop",
     imgPosition: "object-center",
   },

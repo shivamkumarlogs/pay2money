@@ -172,6 +172,8 @@ export default function HeroSlider() {
                     sizes="(max-width: 640px) 50vw, (max-width: 768px) 48vw, 600px"
                     className={`object-cover ${slide.imgPosition || "object-center"}`}
                     priority={idx === 1}
+                    loading={idx === 1 ? undefined : "eager"}
+                    placeholder="blur"
                   />
                   {/* Subtle soft edge shadow to eliminate harsh knife-cut look on mobile */}
                   <div className="absolute inset-y-0 left-0 w-6 bg-linear-to-r from-black/20 to-transparent pointer-events-none sm:hidden" />
