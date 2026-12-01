@@ -134,10 +134,10 @@ export const LOAN_PRODUCTS = [
     icon: <Truck />,
   },
   {
-    id: "credit-cards",
-    title: "Credit Cards",
-    name: "Credit Cards",
-    desc: "Best lifetime free cards with airport lounge & rewards",
+    id: "credit-card",
+    title: "Credit Card",
+    name: "Credit Card",
+    desc: "Free credit card with airport lounge & rewards",
     href: "/#loans",
     gridHref: "#calculator",
     img: "/images/icons/credit-cards.png",
@@ -251,7 +251,7 @@ export const HERO_SLIDES = [
     imgPosition: "object-[75%_center] sm:object-center",
   },
   {
-    id: "credit-cards",
+    id: "credit-card",
     title: "Best Credit Card",
     subtitle:
       "Exclusive lifetime-free card with reward points and airport lounge access.",
