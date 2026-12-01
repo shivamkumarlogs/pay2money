@@ -1,4 +1,6 @@
-import React from "react";
+"use client";
+
+import React, { useEffect, useState } from "react";
 import { SITE_CONFIG } from "../data/siteData";
 
 export function WhatsAppIcon({ className = "w-6 h-6" }) {
@@ -15,18 +17,34 @@ export function WhatsAppIcon({ className = "w-6 h-6" }) {
 }
 
 export default function WhatsAppButton() {
+  const [expanded, setExpanded] = useState(true);
+
+  useEffect(() => {
+    const timer = setTimeout(() => {
+      setExpanded(false);
+    }, 500);
+
+    return () => clearTimeout(timer);
+  }, []);
+
   return (
     <a
       href={SITE_CONFIG.whatsappHref}
       target="_blank"
       rel="noopener noreferrer"
       aria-label="Chat with Pay2Money on WhatsApp"
-      className="fixed bottom-4 right-4 sm:bottom-5 sm:right-5 z-40 inline-flex items-center justify-center w-12 h-12 sm:w-auto sm:h-auto sm:px-5 sm:py-3 sm:gap-2 rounded-full bg-[#20BD5A] hover:bg-[#25D366] text-white shadow-lg hover:shadow-xl hover:scale-[1.03] active:scale-[0.98] transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#25D366] focus-visible:ring-offset-2"
+      className={`fixed bottom-4 right-4 sm:bottom-5 sm:right-5 z-40 inline-flex items-center justify-center h-12 sm:h-auto rounded-full bg-[#20BD5A] hover:bg-[#25D366] text-white shadow-lg hover:shadow-xl hover:scale-[1.03] active:scale-[0.98] transition-all duration-500 ease-in-out motion-reduce:transition-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#25D366] focus-visible:ring-offset-2 ${
+        expanded ? "px-4" : "px-3"
+      } sm:px-5 sm:py-3`}
     >
       <WhatsAppIcon className="w-6 h-6 sm:w-5.5 sm:h-5.5 shrink-0" />
-      <span className="hidden sm:inline text-sm font-bold tracking-tight whitespace-nowrap">
+      <span
+        className={`overflow-hidden whitespace-nowrap text-xs sm:text-sm font-bold tracking-tight transition-all duration-500 ease-in-out motion-reduce:transition-none ${
+          expanded ? "max-w-32 opacity-100 ml-2" : "max-w-0 opacity-0 ml-0"
+        } sm:max-w-32 sm:opacity-100 sm:ml-2`}
+      >
         Chat With Us
       </span>
     </a>
   );
-} 
+}
