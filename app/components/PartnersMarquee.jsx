@@ -52,12 +52,12 @@ export default function PartnersMarquee() {
         </p>
       </div>
 
-      <div className="flex overflow-hidden">
+      <div className="flex">
         <div className="partners-marquee-track flex gap-3.5 sm:gap-4 pl-4 sm:pl-6">
           {marqueeItems.map((partner, idx) => (
             <div
               key={`${partner.name}-${idx}`}
-              className="w-48 sm:w-56 h-20 sm:h-22 px-6 py-4 rounded-2xl bg-white border border-slate-200/80 shadow-xs shrink-0 flex items-center justify-center"
+              className="w-48 sm:w-56 h-20 sm:h-22 px-6 py-4 rounded-2xl bg-white border border-slate-200/80 shrink-0 flex items-center justify-center"
             >
               <img
                 src={partner.logo}
