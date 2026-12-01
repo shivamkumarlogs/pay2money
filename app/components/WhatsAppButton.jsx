@@ -21,12 +21,12 @@ export default function WhatsAppButton() {
       target="_blank"
       rel="noopener noreferrer"
       aria-label="Chat with Pay2Money on WhatsApp"
-      className="fixed bottom-4 right-4 sm:bottom-5 sm:right-5 z-40 inline-flex items-center gap-2 px-4 py-2.5 sm:px-5 sm:py-3 rounded-full bg-[#25D366] hover:bg-[#20BD5A] text-white shadow-lg hover:shadow-xl hover:scale-[1.03] active:scale-[0.98] transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#25D366] focus-visible:ring-offset-2"
+      className="fixed bottom-4 right-4 sm:bottom-5 sm:right-5 z-40 inline-flex items-center justify-center w-12 h-12 sm:w-auto sm:h-auto sm:px-5 sm:py-3 sm:gap-2 rounded-full bg-[#20BD5A] hover:bg-[#25D366] text-white shadow-lg hover:shadow-xl hover:scale-[1.03] active:scale-[0.98] transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#25D366] focus-visible:ring-offset-2"
     >
-      <WhatsAppIcon className="w-5 h-5 sm:w-5.5 sm:h-5.5 shrink-0" />
-      <span className="text-xs sm:text-sm font-bold tracking-tight whitespace-nowrap">
+      <WhatsAppIcon className="w-6 h-6 sm:w-5.5 sm:h-5.5 shrink-0" />
+      <span className="hidden sm:inline text-sm font-bold tracking-tight whitespace-nowrap">
         Chat With Us
       </span>
     </a>
   );
-}
+} 
