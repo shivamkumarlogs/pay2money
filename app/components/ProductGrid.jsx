@@ -50,7 +50,7 @@ export default function ProductGrid() {
             Savings and Investment Accounts
           </h2>
           <p className="text-base sm:text-lg text-slate-600 max-w-2xl mx-auto leading-relaxed font-normal">
-            Digital savings accounts, zero-AMC demat accounts, and high-yield fixed deposits.
+            Digital savings accounts, zero-AMC demat accounts, and fixed deposits.
           </p>
         </div>
 

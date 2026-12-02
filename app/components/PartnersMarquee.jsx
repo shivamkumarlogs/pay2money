@@ -48,7 +48,7 @@ export default function PartnersMarquee() {
           Financing Partners
         </h2>
         <p className="text-base sm:text-lg text-slate-600 max-w-2xl mx-auto leading-relaxed font-normal">
-          Connecting borrowers with India&apos;s leading scheduled commercial banks and RBI-registered NBFCs.
+          India&apos;s leading scheduled commercial banks and RBI-registered NBFCs.
         </p>
       </div>
 

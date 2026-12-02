@@ -78,8 +78,7 @@ export default function EmiCalculator() {
           Calculate Your Monthly Loan EMI
         </h2>
         <p className="text-base sm:text-lg text-slate-600 max-w-2xl mx-auto leading-relaxed font-normal">
-          Use the sliders or enter values manually to calculate your monthly EMI
-          and repayment schedule.
+          Use the sliders or enter values manually to calculate your monthly EMI.
         </p>
       </div>
 

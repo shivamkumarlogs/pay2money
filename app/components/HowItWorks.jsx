@@ -84,8 +84,7 @@ export default function HowItWorks() {
           Fast approvals in simple steps.
         </h2>
         <p className="text-base sm:text-lg text-slate-600 max-w-2xl mx-auto leading-relaxed font-normal">
-          Get sanctioned loan amounts deposited into your bank account with
-          complete transparency.
+          Get your money in your bank account with complete transparency.
         </p>
       </div>
 
