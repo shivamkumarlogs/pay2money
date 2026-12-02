@@ -14,7 +14,7 @@ export default function ProductGrid() {
     >
       <div className="max-w-4xl mx-auto text-center space-y-4 mb-10 sm:mb-14">
         <h2 className="text-2xl sm:text-4xl font-black text-brand-primary tracking-tight leading-[1.15]">
-          Loans and Cards
+          Loans and Card
         </h2>
         <p className="text-base sm:text-lg text-slate-600 max-w-2xl mx-auto leading-relaxed font-normal">
           Simple digital applications with minimal paperwork and instant partner sanctions.
