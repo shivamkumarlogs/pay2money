@@ -31,7 +31,8 @@ export default function ProductCard({ card, className = "" }) {
             aria-hidden="true"
             width={72}
             height={72}
-            loading="eager"
+            sizes="72px"
+            loading="lazy"
             decoding="async"
             className="w-full h-full object-contain transform group-hover:scale-108 transition-transform duration-300 drop-shadow-sm select-none"
           />

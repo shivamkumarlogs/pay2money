@@ -209,7 +209,7 @@ export default function HowItWorks() {
                     className={`text-xl font-black font-mono transition-all duration-300 ${
                       isFilled
                         ? "opacity-0 scale-50 absolute"
-                        : "opacity-80 text-slate-400"
+                        : "opacity-90 text-slate-600"
                     }`}
                   >
                     {step.num}

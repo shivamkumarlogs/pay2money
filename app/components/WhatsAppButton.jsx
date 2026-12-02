@@ -33,7 +33,7 @@ export default function WhatsAppButton() {
       target="_blank"
       rel="noopener noreferrer"
       aria-label="Chat with Pay2Money on WhatsApp"
-      className={`fixed bottom-4 right-4 sm:bottom-5 sm:right-5 z-40 inline-flex items-center justify-center h-12 sm:h-auto rounded-full bg-[#20BD5A] hover:bg-[#25D366] text-white shadow-lg hover:shadow-xl hover:scale-[1.03] active:scale-[0.98] transition-all duration-500 ease-in-out motion-reduce:transition-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#25D366] focus-visible:ring-offset-2 ${
+      className={`fixed bottom-4 right-4 sm:bottom-5 sm:right-5 z-40 inline-flex items-center justify-center h-12 sm:h-auto rounded-full bg-[#128C43] hover:bg-[#157A3D] text-white shadow-lg hover:shadow-xl hover:scale-[1.03] active:scale-[0.98] transition-all duration-500 ease-in-out motion-reduce:transition-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#128C43] focus-visible:ring-offset-2 ${
         expanded ? "px-4" : "px-3"
       } sm:px-5 sm:py-3`}
     >

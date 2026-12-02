@@ -131,7 +131,7 @@ export default function EmiCalculator() {
               className="w-full h-2.5 rounded-lg appearance-none cursor-pointer accent-brand-accent"
             />
 
-            <div className="flex justify-between text-xs text-slate-400 font-semibold mt-2">
+            <div className="flex justify-between text-xs text-slate-600 font-semibold mt-2">
               <span>₹50,000</span>
               <span>₹50 Lakh</span>
               <span>₹1 Crore</span>
@@ -186,7 +186,7 @@ export default function EmiCalculator() {
               className="w-full h-2.5 rounded-lg appearance-none cursor-pointer accent-brand-accent"
             />
 
-            <div className="flex justify-between text-xs text-slate-400 font-semibold mt-2">
+            <div className="flex justify-between text-xs text-slate-600 font-semibold mt-2">
               <span>6.5%</span>
               <span>12%</span>
               <span>24%</span>
@@ -241,7 +241,7 @@ export default function EmiCalculator() {
               className="w-full h-2.5 rounded-lg appearance-none cursor-pointer accent-brand-accent"
             />
 
-            <div className="flex justify-between text-xs text-slate-400 font-semibold mt-2">
+            <div className="flex justify-between text-xs text-slate-600 font-semibold mt-2">
               <span>1 Year</span>
               <span>15 Years</span>
               <span>30 Years ({tenure * 12} Mos)</span>
@@ -281,7 +281,7 @@ export default function EmiCalculator() {
               <span className="text-xs uppercase tracking-wider text-slate-300 font-bold block mb-1">
                 Monthly Repayment (EMI)
               </span>
-              <div className="text-3xl sm:text-4xl lg:text-5xl font-black text-brand-accent tracking-tight">
+              <div className="text-3xl sm:text-4xl lg:text-5xl font-black text-[#D4A24C] tracking-tight">
                 {formatINR(monthlyEmi)}
                 <span className="text-xs sm:text-sm font-normal text-slate-300 ml-1.5">
                   / month
@@ -315,7 +315,7 @@ export default function EmiCalculator() {
                 <span className="text-white font-bold">
                   Total Amount Payable
                 </span>
-                <span className="font-black text-brand-accent text-xl sm:text-2xl">
+                <span className="font-black text-[#D4A24C] text-xl sm:text-2xl">
                   {formatINR(totalPayable)}
                 </span>
               </div>

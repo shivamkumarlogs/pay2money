@@ -169,10 +169,11 @@ export default function HeroSlider() {
                     src={slide.image}
                     alt={slide.imgAlt}
                     fill
-                    sizes="(max-width: 640px) 50vw, (max-width: 768px) 48vw, 600px"
+                    sizes="(max-width: 640px) 44vw, (max-width: 768px) 46vw, 580px"
                     className={`object-cover ${slide.imgPosition || "object-center"}`}
                     priority={idx === 1}
-                    loading={idx === 1 ? undefined : "eager"}
+                    fetchPriority={idx === 1 ? "high" : undefined}
+                    loading={idx === 1 ? undefined : "lazy"}
                     placeholder="blur"
                   />
                   {/* Subtle soft edge shadow to eliminate harsh knife-cut look on mobile */}
@@ -203,19 +204,23 @@ export default function HeroSlider() {
         </button>
 
         {/* Segmented Bottom Pill Indicators */}
-        <div className="absolute bottom-2.5 sm:bottom-3 left-1/2 -translate-x-1/2 z-20 flex items-center gap-1.5 bg-black/20 backdrop-blur-sm px-2.5 py-1 rounded-full">
+        <div className="absolute bottom-1.5 sm:bottom-2 left-1/2 -translate-x-1/2 z-20 flex items-center gap-0.5 bg-black/25 backdrop-blur-sm px-1.5 py-0.5 rounded-full">
           {SLIDES.map((_, idx) => (
             <button
               key={idx}
               onClick={() => goToSlide(idx)}
               type="button"
-              className={`h-1.5 rounded-full transition-all duration-300 cursor-pointer ${
-                idx === activeRealIndex
-                  ? "w-6 bg-white shadow-sm"
-                  : "w-1.5 bg-white/40 hover:bg-white/70"
-              }`}
+              className="min-w-6 min-h-6 flex items-center justify-center cursor-pointer"
               aria-label={`Go to slide ${idx + 1}`}
-            />
+            >
+              <span
+                className={`h-1.5 rounded-full transition-all duration-300 ${
+                  idx === activeRealIndex
+                    ? "w-6 bg-white shadow-sm"
+                    : "w-1.5 bg-white/50 hover:bg-white/80"
+                }`}
+              />
+            </button>
           ))}
         </div>
       </div>

@@ -78,7 +78,7 @@ export default function Faq() {
             <button
               type="button"
               onClick={() => setShowAll((prev) => !prev)}
-              className="text-sm font-bold text-brand-primary hover:text-brand-accent transition-colors cursor-pointer"
+              className="text-sm font-bold text-brand-primary hover:text-brand-accent transition-colors cursor-pointer py-2 px-1"
             >
               {showAll ? "Show Less FAQs" : "Show More FAQs"}
             </button>

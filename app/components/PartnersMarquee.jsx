@@ -62,7 +62,9 @@ export default function PartnersMarquee() {
               <img
                 src={partner.logo}
                 alt={partner.name}
-                loading="eager"
+                width={160}
+                height={40}
+                loading="lazy"
                 decoding="async"
                 className="max-h-9 sm:max-h-10 w-auto max-w-full object-contain"
               />

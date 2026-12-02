@@ -84,10 +84,10 @@ export default function UspMarquee() {
               </div>
 
               <div>
-                <h3 className="text-sm font-bold text-brand-primary leading-snug">
+                <p className="text-sm font-bold text-brand-primary leading-snug">
                   {item.title}
-                </h3>
-                <p className="text-xs text-slate-500 mt-1 leading-normal">
+                </p>
+                <p className="text-xs text-slate-600 mt-1 leading-normal">
                   {item.desc}
                 </p>
               </div>

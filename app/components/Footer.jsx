@@ -13,7 +13,7 @@ export default function Footer() {
           <div className="flex items-center">
             <Link href="/" className="inline-flex items-center gap-2">
               <span className="text-2xl font-black tracking-tight text-white">
-                Pay<span className="text-brand-accent">2</span>Money
+                Pay<span className="text-[#D4A24C]">2</span>Money
               </span>
             </Link>
           </div>
@@ -25,20 +25,20 @@ export default function Footer() {
             </p>
 
             <p className="flex items-center gap-1.5 text-[11px] sm:text-xs text-slate-400">
-              <Phone className="w-3.5 h-3.5 text-brand-accent shrink-0" />
+              <Phone className="w-3.5 h-3.5 text-[#D4A24C] shrink-0" />
               <a
                 href={SITE_CONFIG.phoneHref}
-                className="hover:text-brand-accent transition-colors"
+                className="hover:text-[#D4A24C] transition-colors py-1.5 inline-block"
               >
                 {SITE_CONFIG.phone}
               </a>
             </p>
 
             <p className="flex items-center gap-1.5 text-[11px] sm:text-xs text-slate-400">
-              <Mail className="w-3.5 h-3.5 text-brand-accent shrink-0" />
+              <Mail className="w-3.5 h-3.5 text-[#D4A24C] shrink-0" />
               <a
                 href={SITE_CONFIG.emailHref}
-                className="hover:text-brand-accent transition-colors"
+                className="hover:text-[#D4A24C] transition-colors py-1.5 inline-block"
               >
                 {SITE_CONFIG.email}
               </a>
@@ -64,8 +64,8 @@ export default function Footer() {
               &copy; {currentYear} {SITE_CONFIG.name}. All rights reserved.
             </p>
             <div className="flex items-center gap-5">
-              <Link href="/privacy-policy" className="hover:text-brand-accent transition-colors">Privacy Policy</Link>
-              <Link href="/terms-and-conditions" className="hover:text-brand-accent transition-colors">Terms &amp; Conditions</Link>
+              <Link href="/privacy-policy" className="hover:text-[#D4A24C] transition-colors py-1.5 inline-block">Privacy Policy</Link>
+              <Link href="/terms-and-conditions" className="hover:text-[#D4A24C] transition-colors py-1.5 inline-block">Terms &amp; Conditions</Link>
             </div>
           </div>
         </div>

@@ -1,16 +1,18 @@
 import React from "react";
+import dynamic from "next/dynamic";
 import Navbar from "./components/Navbar";
 import HeroSlider from "./components/HeroSlider";
 import ProductGrid from "./components/ProductGrid";
-import EmiCalculator from "./components/EmiCalculator";
-import HowItWorks from "./components/HowItWorks";
 import PartnersMarquee from "./components/PartnersMarquee";
-import Faq from "./components/Faq";
 import CtaBanner from "./components/CtaBanner";
 import Hero from "./components/Hero";
 import UspMarquee from "./components/UspMarquee";
 import Footer from "./components/Footer";
 import { FAQ_ITEMS, LOAN_PRODUCTS } from "./data/siteData";
+
+const EmiCalculator = dynamic(() => import("./components/EmiCalculator"));
+const HowItWorks = dynamic(() => import("./components/HowItWorks"));
+const Faq = dynamic(() => import("./components/Faq"));
 
 export default function Home() {
   const pageSchema = {
