@@ -57,8 +57,9 @@ export const metadata = {
   },
   icons: {
     icon: [
-      { url: "/favicon.ico", sizes: "32x32" },
+      { url: "/favicon.ico", sizes: "any" },
       { url: "/icon.png", type: "image/png", sizes: "48x48" },
+      { url: "/icon-192.png", type: "image/png", sizes: "192x192" },
     ],
     apple: [{ url: "/apple-icon.png", sizes: "180x180", type: "image/png" }],
   },
@@ -138,9 +139,6 @@ export default function RootLayout({ children }) {
     <html lang="en" className={manrope.variable}>
       <head>
         <meta name="theme-color" content="#081528" />
-        <link rel="icon" href="/favicon.ico" sizes="32x32" />
-        <link rel="icon" href="/icon.png" sizes="48x48" type="image/png" />
-        <link rel="apple-touch-icon" href="/apple-icon.png" />
         {process.env.NEXT_PUBLIC_GA_ID && (
           <>
             <Script
