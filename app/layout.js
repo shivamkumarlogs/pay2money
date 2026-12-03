@@ -14,33 +14,30 @@ const manrope = localFont({
 export const metadata = {
   metadataBase: new URL("https://www.pay2money.com"),
   title: {
-    default: "Pay2Money - Get Loans Online | Best Rates in India",
+    default: "Pay2Money - Apply for Loans Online in India",
     template: "%s | Pay2Money",
   },
   description:
-    "Get personal, home, business, car, gold & education loans through trusted partner banks and NBFCs. Calculate EMI and get fast loan disbursals on Pay2Money.",
+    "Get personal, instant, home, business, gold & car loans from trusted banks & NBFCs. Fast disbursal, free credit score check & EMI calculator.",
   keywords: [
-    "loan",
-    "personal loan",
-    "instant loan",
-    "home loan",
+    "Pay2Money",
+    "online loan India",
+    "instant loan online",
+    "personal loan India",
     "business loan",
+    "home loan",
     "gold loan",
     "car loan",
     "loan against property",
     "education loan",
-    "credit cards",
-    "CIBIL score",
+    "commercial vehicle loan",
+    "credit card",
+    "free CIBIL score check",
     "EMI calculator",
-    "loan aggregator India",
-    "Pay2Money",
   ],
   authors: [{ name: "Pay2Money", url: "https://www.pay2money.com" }],
   creator: "Pay2Money",
   publisher: "PM Finance Services Pvt Ltd",
-  alternates: {
-    canonical: "/",
-  },
   verification: {
     google: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION || undefined,
   },
@@ -64,28 +61,19 @@ export const metadata = {
     apple: [{ url: "/apple-icon.png", sizes: "180x180", type: "image/png" }],
   },
   openGraph: {
-    title: "Pay2Money - Get Loans Online | Best Rates in India",
+    title: "Pay2Money - Apply for Loans Online in India",
     description:
-      "Get personal, home, business, car, gold & education loans from 40+ banks and NBFCs. Apply online for free on Pay2Money.",
+      "Get personal, instant, home, business, gold & car loans from trusted banks & NBFCs. Fast disbursal, free credit score check & EMI calculator.",
     url: "https://www.pay2money.com",
     siteName: "Pay2Money",
     locale: "en_IN",
     type: "website",
-    images: [
-      {
-        url: "/opengraph-image.jpg",
-        width: 1200,
-        height: 630,
-        alt: "Pay2Money - Digital Loan Facilitation Platform in India",
-      },
-    ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Pay2Money - Get Loans Online | Best Rates in India",
+    title: "Pay2Money - Apply for Loans Online in India",
     description:
-      "Get personal, home, business, car, gold & education loans from 40+ banks and NBFCs. Apply online for free on Pay2Money.",
-    images: ["/opengraph-image.jpg"],
+      "Get personal, instant, home, business, gold & car loans from trusted banks & NBFCs. Fast disbursal, free credit score check & EMI calculator.",
   },
 };
 
@@ -99,6 +87,9 @@ const structuredData = {
       name: "Pay2Money",
       description: "Digital Loan Facilitation and Financial Services in India",
       inLanguage: "en-IN",
+      publisher: {
+        "@id": "https://www.pay2money.com/#organization",
+      },
     },
     {
       "@type": "FinancialService",
@@ -112,6 +103,14 @@ const structuredData = {
         "Online loan facilitation platform connecting borrowers across India with scheduled commercial banks and RBI-registered NBFCs for personal, business, home, and gold loans.",
       telephone: "+91 8447444145",
       email: "info@pay2money.com",
+      contactPoint: {
+        "@type": "ContactPoint",
+        contactType: "customer service",
+        telephone: "+91 8447444145",
+        email: "info@pay2money.com",
+        areaServed: "IN",
+        availableLanguage: ["English", "Hindi"],
+      },
       address: {
         "@type": "PostalAddress",
         streetAddress:
@@ -136,7 +135,7 @@ const structuredData = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en" className={manrope.variable}>
+    <html lang="en-IN" className={manrope.variable}>
       <head>
         <meta name="theme-color" content="#081528" />
         {process.env.NEXT_PUBLIC_GA_ID && (

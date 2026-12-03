@@ -14,6 +14,12 @@ const EmiCalculator = dynamic(() => import("./components/EmiCalculator"));
 const HowItWorks = dynamic(() => import("./components/HowItWorks"));
 const Faq = dynamic(() => import("./components/Faq"));
 
+export const metadata = {
+  alternates: {
+    canonical: "/",
+  },
+};
+
 export default function Home() {
   const pageSchema = {
     "@context": "https://schema.org",
